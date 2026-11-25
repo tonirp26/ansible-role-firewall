@@ -1,8 +1,7 @@
 ---
-- name: Ensure iptables is present.
-  ansible.builtin.apt:
-    name:
-      - iptables
+- name: Ensure iptables is present
+  ansible.builtin.package:
+    name: iptables
     state: present
 
 - name: Flush iptables the first time playbook runs
